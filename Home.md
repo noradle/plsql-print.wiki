@@ -2,7 +2,7 @@ Welcome to the plsql-print wiki!
 
 use noradle's printing API for html/xml is simple, directly, flexible.
 
-see [direct-print-vs-templating][./direct-print-vs-templating]
+see [direct-print-vs-templating](./direct-print-vs-templating)
 
 skeleton
 =========
