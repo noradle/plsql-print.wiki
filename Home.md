@@ -100,13 +100,3 @@ performance
 * TAG API is quick for that it's operated in CPU local cache, little change cause bottleneck
 * multi API use precompiled once template to apply to each item in array
 * so string parse/manipulation operation will not be so big
-
-
-
-compare other languages/framworks
-==================================
-
-JAVA/2EE
--------------
-
-* [jfinal](http://git.oschina.net/jfinal/jfinal) claimed that it's super easy, but it complex
