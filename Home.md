@@ -12,8 +12,8 @@ performance
 * multi API use precompiled once template to apply to each item in array
 * so string parse/manipulation operation will not be so big
 
-why API not template
--------------------
+why direct printing API but not templating
+--------------------------------------------
 
 和 jade 等高端基于页面模板的页面生成模式的比较
 
