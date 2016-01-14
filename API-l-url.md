@@ -32,5 +32,5 @@ used in [API x] and [API o]
 ### [key] 
 * stand for key/full url lookup in ext_url_v view
 
-  [API x]: ./
-  [API o]:
+  [API x]: ./API-x-tag
+  [API o]: ./API-o-ztag
