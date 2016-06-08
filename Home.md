@@ -34,7 +34,7 @@ skeleton
 * `b.*` : basic API to print response body
 * `p.*` : old complex tag print API (deprecated, no documentation)
 * `x.* (tag.*)` : previous version concise tag output, (deprecated)
-* `o.* (ztag.*)` : most concise tag print API
+* [`o.* (ztag.*)`](./API-o-tag) : most concise tag print API
 * `m.* (multi.*)` : concise template repeater
 * `tr.*` (tree.*)` : concise template repeater for tree-like hierachical tag structure
 * `tb.*` (list.*)` : API that assist table meta data printing
