@@ -31,7 +31,8 @@ skeleton
 ### line/tag/html/xml glance
 
 * `h.*` : API to set response headers and meta data or indicators (have its own doc)
-* `b.*` : basic API to print response body
+* [`b.*`](./API-b-bdy) : basic API to print response body
+* [`l`](./API-l-url) : url link that can re-target
 * `p.*` : old complex tag print API (deprecated, no documentation)
 * `x.* (tag.*)` : previous version concise tag output, (deprecated)
 * [`o.* (ztag.*)`](./API-o-ztag) : most concise tag print API
@@ -46,7 +47,7 @@ They are all based on the above b.xxx basic output API except for h.*
 
 You can reference their respective documents.
 
-### basic print
+### [basic print](./API-b-bdy)
 
 * b.l(text) | b.line(text) | b.writeln(text) : write text and add line-break to response body
 * b.w(text) | b.string(text) | b.write(text) : write text to response body
@@ -65,7 +66,7 @@ source [tag.spc][]/[tag.bdy][]
 * text placeholder replacement with single|array value(s)
 * support content escape, stripe `<` and `>`
 
-### ZTAG API
+### [ZTAG API](./API-o-ztag)
 
 source [ztag.spc][]/[ztag.bdy][]
 
@@ -75,27 +76,27 @@ source [ztag.spc][]/[ztag.bdy][]
 * 兼容 plain text
 * 值替换更简洁方便
 
-### multi print
+### [multi print](./API-m-multi)
 
 source [multi.spc][]/[multi.bdy][]
 
 * repeat applying template string for every elements of a array
 * repeat applying template string for every row of a sys_refcursor
 
-### tree print
+### [tree print](./API-tr-tree)
 
 source [tree.spc][]/[tree.bdy][]
 
 * print hierachical SQL query result to nested UL/LI like structure
 
-### Table print
+### [Table print](./API-tb-list)
 
 source [list.spc][]/[list.bdy][]
 
 * configure table caption, thead column headers
 * print sys_refcursor to tbody
 
-### link url print
+### [link url print](./API-l-url)
 
 doc [url.fnc](./url_link.html)
 
