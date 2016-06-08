@@ -35,9 +35,9 @@ skeleton
 * `p.*` : old complex tag print API (deprecated, no documentation)
 * `x.* (tag.*)` : previous version concise tag output, (deprecated)
 * [`o.* (ztag.*)`](./API-o-ztag) : most concise tag print API
-* `m.* (multi.*)` : concise template repeater
-* `tr.*` (tree.*)` : concise template repeater for tree-like hierachical tag structure
-* `tb.*` (list.*)` : API that assist table meta data printing
+* [`m.* (multi.*)`](./API-m-multi) : concise template repeater
+* [`tr.*` (tree.*)`](./API-tr-tree) : concise template repeater for tree-like hierachical tag structure
+* [`tb.*` (list.*)`](./API-tb-list) : API that assist table meta data printing
 * `attr.*` : pre set following tag's attributes (experimental)
 * `tagp.*` : use attr.* to fill in its tag's attributes (experimental)
 
